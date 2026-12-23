@@ -132,7 +132,7 @@ notes beats a large untested change.
    `opex-reviewer` has been added as a collaborator.
 2. Make sure `DECISIONS.md` is filled in.
 3. Optional: a Loom walkthrough of 5 minutes or less, linked in the PR description.
-4. Reply to our email with the PR link.
+4. Send us the PR link on your challenge page. The link to that page is in our email.
 
 Questions during the exercise: email us. If something is ambiguous, make a reasonable
 call, write it down in `DECISIONS.md`, and keep going. That's part of the job.
