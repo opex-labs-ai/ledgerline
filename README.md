@@ -4,6 +4,8 @@
 > 1. Click **Use this template → Create a new repository**, in your own account, set to **Private**. Don't fork (forks are public).
 > 2. In your copy: **Settings → Collaborators** → add `opex-reviewer`.
 > 3. Then read [CHALLENGE.md](CHALLENGE.md). Never open issues or PRs on this repo; it's public.
+>
+> **Time:** the challenge should take about **2 to 3 hours**, but there is **no deadline**. Final-round interviews are held on a rolling basis.
 
 Ledgerline keeps customer wallet balances for a consumer app. A customer tops up
 their wallet by paying through **PayRail** (our payment provider). PayRail tells us the
