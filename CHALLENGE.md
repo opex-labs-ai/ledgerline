@@ -1,8 +1,9 @@
 # Ledgerline challenge: fix, harden, extend
 
-Thanks for taking this on. This is a **90-minute, take-home, async** exercise on a small
-existing service. No one is watching you code. We care about how you work with an
-existing codebase and with AI agents, not about how many features you can produce.
+Thanks for taking this on. This is a **take-home, async** exercise on a small existing
+service. It should take about **2 to 3 hours**, but there is **no deadline**. No one is
+watching you code. We care about how you work with an existing codebase and with AI
+agents, not about how many features you can produce.
 
 **Use any AI tools you like** (Claude Code, Codex, Cursor, Copilot, anything). We expect
 you to use them.
@@ -13,9 +14,9 @@ you to use them.
 
 | | |
 | --- | --- |
-| Start | When you've made your private copy (see **Get your copy** below). Your clock starts at your first commit. |
-| Build | **90 minutes**, aim to stop there. Going 10–15 min over to finish a thought is fine; say so in `DECISIONS.md`. |
-| Write-up | Up to **15 minutes** more for `DECISIONS.md`, not counted in the 90. |
+| Start | When you've made your private copy (see **Get your copy** below). |
+| Time | About **2 to 3 hours** in total, including `DECISIONS.md`. |
+| Deadline | None. Final-round interviews are held on a rolling basis. |
 | Submit | Open a pull request from your branch into `main` of your own private copy. |
 
 ## Get your copy
@@ -37,7 +38,7 @@ make setup && make test
 ```
 
 Python 3.11+, SQLite, no Docker. If setup takes you more than 5 minutes, stop and email
-us. That's our bug, not yours, and we'll pause your clock.
+us. That's our bug, not yours.
 
 Read `README.md` (including the **public contract**), `PAYRAIL_WEBHOOKS.md` and
 `TICKET-142.md`.
@@ -123,7 +124,7 @@ the repo so it **can't quietly reintroduce the bug or break the contract**:
 5. If you move on, the final round is a call where you walk us through your PR and
    `DECISIONS.md`.
 
-We don't expect everything done in 90 minutes. A focused, well-tested fix with honest
+We don't expect everything done in 2 to 3 hours. A focused, well-tested fix with honest
 notes beats a large untested change.
 
 ## Submit
